@@ -1,0 +1,14 @@
+{
+  "WorkspaceID": "dv.ws.45f2cd90-803e-4695-817c-327fd80f1dad",
+  "RepoID": "dv.repo.01aeb6e7-2c2c-4405-b4b0-ca4d81c41924",
+  "Path": "C:\\Users\\user\\Documents\\UnrealProjects\\NuclearRadiationC",
+  "AccountID": "Google_103085153487273753542",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.11",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "NuclearSimulation",
+  "ReadOnly": false,
+  "DigestMethod": "sha1"
+}
